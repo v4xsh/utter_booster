@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.nemo_tmp/
+correction_data/
+*.nemo
+*.ckpt
+*.wav
+*.npy
+.env
+.DS_Store

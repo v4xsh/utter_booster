@@ -1,0 +1,17 @@
+# Tested with Python 3.11 on Arch Linux, CPU-only.
+# Install PyTorch CPU wheels first if your platform does not resolve +cpu wheels automatically:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch torchaudio
+
+torch==2.12.0+cpu
+torchaudio==2.11.0+cpu
+nemo-toolkit[asr] @ git+https://github.com/NVIDIA/NeMo.git@main
+numpy==1.26.4
+soundfile==0.13.1
+PyAudio==0.2.14
+omegaconf==2.3.0
+lhotse==1.33.0
+sentencepiece==0.2.1
+g2p-en==2.1.0
+nltk==3.9.4
+rapidfuzz==3.14.5
+librosa==0.11.0
